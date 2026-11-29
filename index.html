@@ -57,6 +57,17 @@
 @media(max-width:900px){.ifood-feature-art{right:20px;width:190px;opacity:.5}.ifood-feature .card-content{max-width:72%}}
 @media(max-width:650px){.ifood-feature,.full-feature{grid-column:span 1;min-height:0;padding:23px}.ifood-feature-art{position:relative;right:auto;top:auto;width:min(100%,260px);opacity:1;margin:12px auto 20px;transform:none}.ifood-feature .card-content,.full-feature .card-content{max-width:none;margin:22px 0}.ifood-feature .card-content h3,.full-feature .card-content h3{font-size:28px}.ifood-feature .agenda-benefits,.full-feature .agenda-benefits{grid-template-columns:1fr 1fr}.ifood-feature .agenda-actions .button,.full-feature .agenda-actions .button{white-space:normal;text-align:center}}
 @media(max-width:380px){.ifood-feature .agenda-benefits,.full-feature .agenda-benefits{grid-template-columns:1fr}}
+
+/* Separate annual registry cost from the one-time setup fee. */
+.domain-card-bottom{gap:10px;flex-wrap:wrap}
+.domain-card-bottom .domain-prices{display:flex;align-items:stretch;gap:12px;flex:1 1 auto}
+.domain-card-bottom .domain-annual,.domain-card-bottom .domain-setup{display:flex;flex-direction:column;justify-content:center}
+.domain-card-bottom .domain-setup{border-left:2px solid #b7dce1;padding-left:12px}
+.domain-card-bottom .domain-prices small{white-space:nowrap}
+.domain-card-bottom .domain-setup strong{font-size:23px;letter-spacing:-.05em}
+.domain-card-bottom .domain-setup strong span{font-size:14px}
+.domain-card-bottom .circle-arrow{flex:0 0 40px;margin-left:auto}
+@media(max-width:420px){.domain-card-bottom .domain-prices{gap:9px}.domain-card-bottom .domain-setup{padding-left:9px}.domain-card-bottom .domain-annual strong{font-size:25px}.domain-card-bottom .domain-setup strong{font-size:20px}.domain-card-bottom .domain-prices small{font-size:10px}}
 </style>
   </head>
   <body>
@@ -323,10 +334,16 @@
                   mais R$ 10,00 de configuração técnica de DNS (taxa única).
                 </p>
               </div>
-              <div class="card-bottom">
-                <div>
-                  <small>Registro.br / ano</small
-                  ><strong>R$ 40<span>,00</span></strong>
+              <div class="card-bottom domain-card-bottom">
+                <div class="domain-prices">
+                  <div class="domain-annual">
+                    <small>Registro.br / ano</small>
+                    <strong>R$ 40<span>,00</span></strong>
+                  </div>
+                  <div class="domain-setup">
+                    <small>Configuração única</small>
+                    <strong>+ R$ 10<span>,00</span></strong>
+                  </div>
                 </div>
                 <a
                   href="#detalhes-dominio"
